@@ -8,7 +8,7 @@ export default function Home() {
         ICT Student from Finland
       </h2>
       <p className="text-neutral-300 text-lg md:text-xl leading-relaxed max-w-xl mx-auto">
-        Take a look at my work, and feel free to reach out anytime.
+        Take a look at my projects. If you are interested contact me anytime.
       </p>
       <div className="flex flex-col sm:flex-row justify-center gap-4 mt-4">
         <a

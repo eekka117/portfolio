@@ -3,27 +3,27 @@ export default function Projects() {
     {
       name: "React Store Site",
       description:
-        "Simple react store site with a working shopping cart and checkout.",
+        "Clothing store site with shopping cart and checkout.",
       image: "https://placehold.co/400x250?text=React+Store+Site",
       link: "https://eeroja23fanikauppa2.node.treok.io/",
     },
     {
       name: "PHP Techstore Site",
       description:
-        "Website built in PHP with login/register, shopping cart and item browsing.",
+        "Online store with shopping cart and item browsing.",
       image: "https://placehold.co/400x250?text=PHP+Techstore+Site",
       link: "https://techstore.eeroja23.treok.io/",
     },
     {
-      name: "Iron Veil - Unity 2D game",
+      name: "Iron Veil 2D Unity game",
       description: "2D action platformer game made with Unity.",
       image: "https://placehold.co/400x250?text=Iron+Veil",
       link: "https://play.unity.com/en/games/753b6076-b1a3-4da3-bdfe-174ee9091c89/ironveil",
     },
     {
-      name: "Retro To-Do App (Windows 98 Style)",
+      name: "Retro To-Do App",
       description:
-        "A simple Windows 98-style To-Do List web application built with HTML, CSS, and JavaScript.",
+        "Windows 98-style To-Do App made with Javascript.",
       image: "https://placehold.co/400x250?text=Retro+To-Do+App",
       link: "https://eekka117.github.io/retro-to-do-app/",
     },

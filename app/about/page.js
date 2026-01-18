@@ -9,7 +9,11 @@ export default function About() {
     "Node.js",
     "Tailwind",
     "Next.js",
-    "MySQL",
+    "SQL",
+    "Docker",
+    "GitHub",
+    "Unity",
+    "phpMyAdmin",
     "Figma",
     "Vite",
     "Adobe Photoshop",
@@ -41,7 +45,7 @@ export default function About() {
           ICT student at Tampere Vocational College, Finland
         </h2>
         <p className="text-neutral-300 mb-6 leading-relaxed">
-          I enjoy working on small projects. I'm aiming to become a full-stack
+          I enjoy working on small projects. I am aiming to become a full-stack
           developer.
         </p>
 

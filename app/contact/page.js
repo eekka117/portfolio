@@ -9,7 +9,7 @@ export default function Contact() {
       </h1>
 
       <p className="text-neutral-300 text-lg md:text-xl leading-relaxed max-w-xl mx-auto">
-        Open to job opportunities and collaborations.
+        Open to job opportunities. Feel free to contact me.
       </p>
 
       <div className="flex flex-col items-center gap-4 pt-2">
