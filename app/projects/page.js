@@ -1,30 +1,30 @@
+import { assets } from "../assets/assets";
+import Image from "next/image";
+
 export default function Projects() {
   const projects = [
     {
       name: "React Store Site",
-      description:
-        "Clothing store site with shopping cart and checkout.",
-      image: "https://placehold.co/400x250?text=React+Store+Site",
+      description: "Clothing store site with shopping cart and checkout.",
+      image: assets.placeholder,
       link: "https://eeroja23fanikauppa2.node.treok.io/",
     },
     {
       name: "PHP Techstore Site",
-      description:
-        "Online store with shopping cart and item browsing.",
-      image: "https://placehold.co/400x250?text=PHP+Techstore+Site",
+      description: "Online store with shopping cart and item browsing.",
+      image: assets.placeholder,
       link: "https://techstore.eeroja23.treok.io/",
     },
     {
       name: "Iron Veil 2D Unity game",
       description: "2D action platformer game made with Unity.",
-      image: "https://placehold.co/400x250?text=Iron+Veil",
+      image: assets.placeholder,
       link: "https://play.unity.com/en/games/753b6076-b1a3-4da3-bdfe-174ee9091c89/ironveil",
     },
     {
       name: "Retro To-Do App",
-      description:
-        "Windows 98-style To-Do App made with Javascript.",
-      image: "https://placehold.co/400x250?text=Retro+To-Do+App",
+      description: "Windows 98-style To-Do App made with Javascript.",
+      image: assets.to_do_app,
       link: "https://eekka117.github.io/retro-to-do-app/",
     },
   ];
@@ -39,13 +39,12 @@ export default function Projects() {
               <a
                 key={index}
                 href={project.link}
-                className="block bg-neutral-800 rounded-xl overflow-hidden transform hover:scale-105 transition"
+                className="block bg-neutral-800 rounded-xl overflow-hidden transition hover:bg-neutral-700"
               >
                 <div className="w-full aspect-[16/10] relative">
-                  <img
+                  <Image
                     src={project.image}
-                    alt={project.name}
-                    className="w-full h-full object-cover"
+                    alt="project screenshot"
                   />
                 </div>
                 <div className="p-4">
