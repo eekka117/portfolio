@@ -2,7 +2,7 @@
 
 import { assets } from "../assets/assets";
 import { Home as HomeIcon, User, Folder, Mail, Menu } from "lucide-react";
-import { FaLinkedin, FaGithub, FaTwitter } from "react-icons/fa6";
+import { FaLinkedin, FaGithub, FaXTwitter } from "react-icons/fa6";
 import Image from "next/image";
 import Link from "next/link";
 import React, { useState } from "react";
@@ -21,7 +21,7 @@ const Navbar = () => {
   ];
 
   const socialLinks = [
-    { icon: FaTwitter, href: "https://twitter.com/eekka117", label: "Twitter" },
+    { icon: FaXTwitter, href: "https://x.com/eekka117", label: "X" },
     { icon: FaLinkedin, href: "https://linkedin.com/", label: "LinkedIn" },
     { icon: FaGithub, href: "https://github.com/eekka117", label: "GitHub" },
   ];
