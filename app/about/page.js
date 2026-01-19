@@ -1,24 +1,31 @@
 export default function About() {
   const techs = [
+    // Web and coding languages
     "JavaScript",
     "HTML",
     "CSS",
     "PHP",
     "C# (Unity)",
+
+    // Frameworks and libraries
     "React",
+    "Next.js",
     "Node.js",
     "Tailwind",
-    "Next.js",
-    "SQL",
-    "Docker",
-    "GitHub",
     "Unity",
-    "phpMyAdmin",
-    "Figma",
+
+    // Databases
+    "SQL (MySQL, MongoDB)",
+
+    // Tools
+    "Git / GitHub",
+    "Docker",
+    "VSCode",
     "Vite",
-    "Adobe Photoshop",
-    "Adobe Illustrator",
-    "Adobe XD",
+
+    // Design and Ui
+    "Figma",
+    "Adobe Creative Suite",
   ];
 
   const languages = [
@@ -38,7 +45,7 @@ export default function About() {
   ];
 
   return (
-    <section className="flex flex-col items-center min-h-full p-8 md:p-16 text-neutral-100 space-y-8">
+    <section className="flex flex-col items-center min-h-full p-8 md:p-16 mt-12 md:mt-0 text-neutral-100 space-y-8">
       <div className="max-w-3xl w-full">
         <h1 className="text-4xl md:text-5xl font-bold mb-2">Eerik Ojala</h1>
         <h2 className="text-xl md:text-2xl text-neutral-400 mb-3">

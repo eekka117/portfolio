@@ -2,6 +2,7 @@
 
 import { assets } from "../assets/assets";
 import { Home as HomeIcon, User, Folder, Mail, Menu } from "lucide-react";
+import { FaLinkedin, FaGithub, FaTwitter } from "react-icons/fa6";
 import Image from "next/image";
 import Link from "next/link";
 import React, { useState } from "react";
@@ -19,6 +20,12 @@ const Navbar = () => {
     { name: "Contact", icon: Mail, href: "/contact" },
   ];
 
+  const socialLinks = [
+    { icon: FaTwitter, href: "https://twitter.com/eekka117", label: "Twitter" },
+    { icon: FaLinkedin, href: "https://linkedin.com/", label: "LinkedIn" },
+    { icon: FaGithub, href: "https://github.com/eekka117", label: "GitHub" },
+  ];
+
   return (
     <>
       <div className="md:hidden fixed top-0 left-0 right-0 bg-neutral-900 z-50 flex items-center justify-between px-4 py-2 border-b border-neutral-800">
@@ -31,14 +38,14 @@ const Navbar = () => {
       </div>
 
       {mobileMenuOpen && (
-        <div className="md:hidden fixed top-14 left-0 right-0 bg-neutral-900 z-40 flex flex-col px-4 py-2 border-b border-neutral-800">
+        <div className="md:hidden fixed top-14 left-0 right-0 bg-neutral-900 z-40 flex flex-col px-4 py-4 space-y-2 border-b border-neutral-800">
           {navItems.map((item) => {
             const isActive = pathname === item.href;
             return (
               <Link
                 key={item.name}
                 href={item.href}
-                className={`flex items-center gap-3 px-3 py-2 rounded-md hover:bg-neutral-800 transition ${
+                className={`flex items-center gap-3 px-4 py-3 rounded-lg hover:bg-neutral-800 transition ${
                   isActive ? "bg-neutral-800 font-semibold" : ""
                 }`}
                 onClick={() => setMobileMenuOpen(false)}
@@ -64,7 +71,7 @@ const Navbar = () => {
           </div>
           <div className="text-center">
             <div className="font-semibold">Eerik Ojala</div>
-            <div className="text-sm text-neutral-400">Student</div>
+            <div className="text-sm text-neutral-400">ICT Student</div>
           </div>
         </div>
 
@@ -86,8 +93,22 @@ const Navbar = () => {
           })}
         </nav>
 
-        <div className="mt-auto text-xs text-neutral-500 text-center pt-4">
-          © {year} Eerik Ojala
+        <div className="mt-auto text-center space-y-3">
+          <div className="text-xs text-neutral-500">© {year} Eerik Ojala</div>
+          <div className="flex gap-4 justify-center">
+            {socialLinks.map((social) => (
+              <a
+                key={social.label}
+                href={social.href}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="text-neutral-200 hover:bg-neutral-800 p-3 rounded-full transition-colors duration-200 text-xl"
+                aria-label={social.label}
+              >
+                <social.icon />
+              </a>
+            ))}
+          </div>
         </div>
       </aside>
     </>

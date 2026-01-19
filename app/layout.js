@@ -17,7 +17,7 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <body className={`${outfit.className} antialiased`}>
-        <div className="flex h-screen overflow-x-hidden">
+        <div className="flex h-screen">
           <Navbar />
           <main className="flex-1 p-10 box-border overflow-auto">
             {children}
