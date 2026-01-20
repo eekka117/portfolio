@@ -9,5 +9,5 @@ export const assets = {
   to_do_app,
   placeholder,
   techstore,
-  react_store
+  react_store,
 };
