@@ -1,9 +1,13 @@
 import profile_picture from "./oma_kuva.jpg";
 import to_do_app from "./to_do_app.png";
 import placeholder from "./placeholder.jpeg";
+import techstore from "./techstore.png";
+import react_store from "./react_store.png";
 
 export const assets = {
   profile_picture,
   to_do_app,
-  placeholder
+  placeholder,
+  techstore,
+  react_store
 };

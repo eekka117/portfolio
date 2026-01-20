@@ -6,13 +6,13 @@ export default function Projects() {
     {
       name: "React Store Site",
       description: "Clothing store site with shopping cart and checkout.",
-      image: assets.placeholder,
+      image: assets.react_store,
       link: "https://eeroja23fanikauppa2.node.treok.io/",
     },
     {
       name: "PHP Techstore Site",
       description: "Online store with shopping cart and item browsing.",
-      image: assets.placeholder,
+      image: assets.techstore,
       link: "https://techstore.eeroja23.treok.io/",
     },
     {
@@ -45,6 +45,9 @@ export default function Projects() {
                   <Image
                     src={project.image}
                     alt="project screenshot"
+                    fill
+                    className="object-cover"
+                    sizes="(max-width: 768px) 100vw, 33vw"
                   />
                 </div>
                 <div className="p-4">

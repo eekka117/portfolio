@@ -1,7 +1,13 @@
 import { MailIcon, PhoneIcon } from "lucide-react";
 import { FaXTwitter, FaLinkedin, FaGithub } from "react-icons/fa6";
+import Link from "next/link";
 
 export default function Contact() {
+  const socialLinks = [
+    { icon: FaXTwitter, href: "https://x.com/eekka117", label: "X" },
+    { icon: FaLinkedin, href: "https://linkedin.com/", label: "LinkedIn" },
+    { icon: FaGithub, href: "https://github.com/eekka117", label: "GitHub" },
+  ];
   return (
     <section className="flex flex-col items-center justify-center min-h-full p-8 md:p-16 text-center space-y-6 text-neutral-100">
       <h1 className="text-4xl md:text-6xl font-extrabold tracking-tight">
@@ -31,33 +37,20 @@ export default function Contact() {
       </div>
 
       <div className="flex flex-col sm:flex-row justify-center gap-4 pt-4">
-        <a
-          href="https://linkedin.com/"
-          rel="noopener noreferrer"
-          className="flex items-center justify-center gap-2 px-6 py-3 bg-neutral-800 rounded-lg hover:bg-neutral-700 transition"
-        >
-          <FaLinkedin className="text-lg" />
-          LinkedIn
-        </a>
-
-        <a
-          href="https://github.com/eekka117"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="flex items-center justify-center gap-2 px-6 py-3 bg-neutral-800 rounded-lg hover:bg-neutral-700 transition"
-        >
-          <FaGithub className="text-lg" />
-          GitHub
-        </a>
-
-        <a
-          href="https://twitter.com/eekka117"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="flex items-center justify-center gap-2 px-6 py-3 bg-neutral-800 rounded-lg hover:bg-neutral-700 transition"
-        >
-          <FaXTwitter className="text-lg" />X
-        </a>
+        {socialLinks.map((item) => {
+          return (
+            <Link
+              key={item.label}
+              href={item.href}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex items-center justify-center gap-2 px-6 py-3 bg-neutral-800 rounded-lg hover:bg-neutral-700 transition"
+            >
+              <item.icon className="text-lg" />
+              {item.label}
+            </Link>
+          );
+        })}
       </div>
     </section>
   );
