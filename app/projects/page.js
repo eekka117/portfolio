@@ -4,28 +4,28 @@ import Image from "next/image";
 export default function Projects() {
   const projects = [
     {
-      name: "React Store Site",
-      description: "Clothing store site with shopping cart and checkout.",
-      image: assets.react_store,
-      link: "https://eeroja23fanikauppa2.node.treok.io/",
-    },
-    {
-      name: "PHP Techstore Site",
-      description: "Online store with shopping cart and item browsing.",
-      image: assets.techstore,
-      link: "https://techstore.eeroja23.treok.io/",
-    },
-    {
-      name: "Iron Veil 2D Unity game",
-      description: "2D action platformer game made with Unity.",
-      image: assets.placeholder,
-      link: "https://play.unity.com/en/games/753b6076-b1a3-4da3-bdfe-174ee9091c89/ironveil",
-    },
-    {
       name: "Retro To-Do App",
       description: "Windows 98-style To-Do App made with Javascript.",
       image: assets.to_do_app,
       link: "https://eekka117.github.io/retro-to-do-app/",
+    },
+    {
+      name: "Coming soon...",
+      description: "#",
+      image: assets.placeholder,
+      link: " ",
+    },
+    {
+      name: "Coming soon...",
+      description: "#",
+      image: assets.placeholder,
+      link: " ",
+    },
+    {
+      name: "Coming soon...",
+      description: "#",
+      image: assets.placeholder,
+      link: " ",
     },
   ];
 

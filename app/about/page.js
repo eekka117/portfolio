@@ -42,6 +42,13 @@ export default function About() {
       description:
         "Built a web app using React and Node.js that uses AI to help users learn coding with exercises and feedback.",
     },
+    {
+      role: "On-the-Job Training",
+      company: "Missing-Link Oy",
+      period: "2026",
+      description:
+        "Experimented with LLMs, tested and measured radio frequencies using NanoVNA, built and configured a Ubuntu server on a Raspberry Pi, and installed/configured various Linux distributions.",
+    },
   ];
 
   return (
