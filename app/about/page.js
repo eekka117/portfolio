@@ -56,7 +56,7 @@ export default function About() {
       <div className="max-w-3xl w-full">
         <h1 className="text-4xl md:text-5xl font-bold mb-2">Eerik Ojala</h1>
         <h2 className="text-xl md:text-2xl text-neutral-400 mb-3">
-          ICT student at Tampere Vocational College, Finland
+          ICT student at Oulu University of Applied Sciences, Finland
         </h2>
         <p className="text-neutral-300 mb-6 leading-relaxed">
           I enjoy working on small projects. I am aiming to become a full-stack
